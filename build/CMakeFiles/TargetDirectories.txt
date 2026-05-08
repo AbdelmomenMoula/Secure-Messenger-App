@@ -1,0 +1,3 @@
+C:/Users/abdel/Desktop/SecureMessenger/build/CMakeFiles/messenger.dir
+C:/Users/abdel/Desktop/SecureMessenger/build/CMakeFiles/edit_cache.dir
+C:/Users/abdel/Desktop/SecureMessenger/build/CMakeFiles/rebuild_cache.dir
